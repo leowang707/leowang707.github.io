@@ -673,12 +673,12 @@ section {
   background: #149ddd;
   color: #fff;
 }
-.services .project-credit {
-  color: #6c757d;
-  font-size: 12px;
+.services .project-img-wide {
+  height: 360px;
 }
 @media (max-width: 768px) {
-  .services .project-img-lg {
+  .services .project-img-lg,
+  .services .project-img-wide {
     height: 220px;
   }
 }
