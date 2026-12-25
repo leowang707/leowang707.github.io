@@ -52,9 +52,7 @@
           <!--<a href="#" class="twitter"><i class="bx bxl-twitter"></i></a> -->
           <a href="https://www.facebook.com/leo.wang.752861?mibextid=LQQJ4d" target="_blank" class="facebook"><i class="bx bxl-facebook"></i></a>
           <a href="https://github.com/leowang707" target="_blank" class="github"><i class="bx bxl-github"></i></a>
-          <!-- TODO: add your real LinkedIn URL and un-comment
-          <a href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-          -->
+          <a href="https://www.linkedin.com/in/leo-wang-b9127b420/" target="_blank" rel="noopener" class="linkedin" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
         </div>
       </div>
 
@@ -79,6 +77,10 @@
     <div class="hero-container" data-aos="fade-in">
       <h1>Leo-Wang</h1>
       <p>I'm a <span class="typed" data-typed-items="Robotics Engineer, Computer Vision Researcher, ROS Developer"></span></p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-hero btn-hero-primary scrollto">View Projects</a>
+        <a href="#contact" class="btn-hero scrollto">Contact Me</a>
+      </div>
     </div>
   </section><!-- End Hero -->
 
@@ -147,11 +149,23 @@
         </div>
 
         <div class="row">
-          <div class="col-lg-6 icon-box" data-aos="fade-up">
+          <div class="col-12 icon-box mb-5" data-aos="fade-up">
             <div class="icon"><i class="bi bi-water"></i></div>
             <h4 class="title"><a href="https://github.com/leowang707/opencv-cuda-plus" target="_blank">Multi-Camera Panoramic Perception & Distance Estimation (M.S. Thesis)</a></h4>
             <p class="description">GPU-accelerated panoramic stitching pipeline for three fisheye cameras (~15–18 FPS). Trained an RT-DETR model on a self-built maritime dataset (mAP@0.5 = 0.978) with monocular ranging fused from bounding-box geometry and horizon cues. Deployed via ROS + Docker and field-validated on a real USV, reaching 87.5% obstacle-avoidance success over 8 trials.</p>
-            <img src="assets/img/project-usv.jpg" class="img-fluid rounded mt-3 project-img" alt="Multi-camera USV maritime perception">
+            <a href="https://github.com/leowang707/opencv-cuda-plus" target="_blank" rel="noopener" class="btn-code"><i class="bi bi-github"></i> View Code</a>
+            <div class="row mt-3 g-3">
+              <div class="col-md-7"><img src="assets/img/project-usv-panorama.jpg" class="img-fluid rounded project-img project-img-lg" alt="Stitched panorama from the USV's fisheye cameras inside a shipyard"></div>
+              <div class="col-md-5"><img src="assets/img/project-usv.jpg" class="img-fluid rounded project-img project-img-lg" alt="USV used for field validation"></div>
+            </div>
+          </div>
+          <div class="col-lg-6 icon-box" data-aos="fade-up">
+            <div class="icon"><i class="bi bi-window"></i></div>
+            <h4 class="title"><a href="https://github.com/leowang707/GUI" target="_blank">USV Monitoring & Remote-Operation Web GUI</a></h4>
+            <p class="description">Browser-based dashboard connected to ROS over rosbridge WebSocket, bringing camera feeds, map and waypoint tools, vehicle status, and RTSP live streaming into one interface. Shows the vehicle's autonomous / manual / manned mode in real time and works with offline map tiles in the field.</p>
+            <a href="https://github.com/leowang707/GUI" target="_blank" rel="noopener" class="btn-code"><i class="bi bi-github"></i> View Code</a>
+            <img src="assets/img/project-gui.jpg" class="img-fluid rounded mt-3 project-img" alt="Map tab of the USV monitoring GUI showing Budai harbor">
+            <small class="project-credit">Map data © OpenStreetMap contributors</small>
           </div>
           <div class="col-lg-6 icon-box" data-aos="fade-up" data-aos-delay="100">
             <div class="icon"><i class="bi bi-truck"></i></div>
@@ -160,7 +174,6 @@
             <img src="assets/img/project-amr.jpg" class="img-fluid rounded mt-3 project-img" alt="Smart-factory AMR autonomous vehicle">
           </div>
         </div>
-        <!-- TODO: add more project cards, e.g. GUI (in progress) once it has a description -->
 
       </div>
     </section><!-- End Projects Section -->
