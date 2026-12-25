@@ -11,10 +11,9 @@ This is a plain static site (no build step, no Jekyll) based on the [iPortfolio]
 ```
 .
 ├── index.html              # the entire site — one page, sections in order (see below)
-├── forms/contact.php        # backend for the contact form (see note below)
 └── assets/
     ├── css/style.css        # your custom styles / overrides
-    ├── js/main.js            # site behavior (nav, animations, form handling)
+    ├── js/main.js            # site behavior (nav, animations)
     ├── img/                  # your actual photos/icons (profile pic, favicon)
     └── vendor/                # third-party libraries (Bootstrap, AOS, Typed.js, etc.) — don't need to touch these
 ```
@@ -30,17 +29,11 @@ Everything is in **`index.html`**, split into `<section id="...">` blocks in thi
 | Projects | Project cards (title, description, GitHub link) | `id="projects"` |
 | Skills | Skills grouped by category | `id="skills"` |
 | Resume | Summary, education, work experience | `id="resume"` |
-| Contact | Location, email, phone, map, contact form | `id="contact"` |
+| Contact | Location, email, phone, map | `id="contact"` |
 
 To add a new project card, copy one `<div class="col-lg-4 col-md-6 icon-box">...</div>` block inside the Projects section and edit the title/link/description.
 
 To update your profile photo, replace `assets/img/my_profile_img.jpg` (keep the same filename, or update the `src` in the About section of `index.html`).
-
-## Known limitation
-
-The contact form (`forms/contact.php`) requires a PHP-capable server. **GitHub Pages only serves static files and cannot run PHP**, so the form will not currently send email as-is. To make it work, either:
-- swap the form's `action` to a static form service (e.g. [Formspree](https://formspree.io/)), or
-- remove the contact form and just list your email directly.
 
 ## Local preview
 
