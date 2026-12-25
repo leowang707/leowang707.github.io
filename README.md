@@ -25,13 +25,13 @@ Everything is in **`index.html`**, split into `<section id="...">` blocks in thi
 | Section | What it is | Line marker to search for |
 |---|---|---|
 | Hero | Name + rotating title text | `id="hero"` |
-| About | Bio, contact details, education | `id="about"` |
+| About | Bio, location, degree, email | `id="about"` |
 | Projects | Project cards (title, description, GitHub link) | `id="projects"` |
 | Skills | Skills grouped by category | `id="skills"` |
-| Resume | Summary, education, work experience | `id="resume"` |
-| Contact | Location, email, phone, map | `id="contact"` |
+| Resume | Education, work experience | `id="resume"` |
+| Contact | Location, email, map | `id="contact"` |
 
-To add a new project card, copy one `<div class="col-lg-4 col-md-6 icon-box">...</div>` block inside the Projects section and edit the title/link/description.
+To add a new project card, copy one `<div class="col-12 icon-box">...</div>` block inside the Projects section and edit the title/link/description.
 
 To update your profile photo, replace `assets/img/my_profile_img.jpg` (keep the same filename, or update the `src` in the About section of `index.html`).
 

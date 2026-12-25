@@ -378,6 +378,31 @@ section {
 /*--------------------------------------------------------------
 # Akills
 --------------------------------------------------------------*/
+.skills .skill-group {
+  margin-bottom: 24px;
+}
+.skills .skill-group h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #050d18;
+  margin-bottom: 12px;
+}
+.skills .skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.skills .skill-tags li {
+  padding: 5px 14px;
+  background: #fff;
+  border: 1px solid #c5dcef;
+  border-radius: 50px;
+  color: #173b6c;
+  font-size: 14px;
+}
 .skills .progress {
   height: 60px;
   display: block;
